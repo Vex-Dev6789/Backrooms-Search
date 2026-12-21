@@ -1,0 +1,66 @@
+[
+    {
+        "id": "L-000",
+        "name": "Level 0",
+        "type": "LEVEL",
+        "danger": "Class 1",
+        "description": "The Lobby. Endless yellow rooms.",
+        "image": ""
+    },
+    {
+        "id": "L-001",
+        "name": "Level 1",
+        "type": "LEVEL",
+        "danger": "Class 1",
+        "description": "Concrete rooms and industrial spaces.",
+        "image": ""
+    },
+    {
+        "id": "L-002",
+        "name": "Level 2",
+        "type": "LEVEL",
+        "danger": "Class 3",
+        "description": "Long industrial corridors.",
+        "image": ""
+    },
+    {
+        "id": "E-001",
+        "name": "Smiler",
+        "type": "ENTITY",
+        "danger": "High",
+        "description": "A mysterious entity with a glowing smile.",
+        "image": ""
+    },
+    {
+        "id": "E-002",
+        "name": "Hound",
+        "type": "ENTITY",
+        "danger": "High",
+        "description": "A hostile dog-like humanoid entity.",
+        "image": ""
+    },
+    {
+        "id": "?",
+        "name": "Bacteria",
+        "type": "ENTITY",
+        "danger": "1",
+        "description": "Been in Level 1",
+        "image": ""
+    },
+    {
+        "id": "L-003",
+        "name": "The Infinite Mall",
+        "type": "LEVEL",
+        "danger": "LEVEL",
+        "description": "An endless abandoned shopping mall.",
+        "image": ""
+    },
+    {
+        "id": "E-003",
+        "name": "Bacteria (image)",
+        "type": "ENTITY",
+        "danger": "Extreme",
+        "description": "• A tall, thin, pitch-black humanoid entity composed of tangled wire-like limbs. It stalks prey through Level 0, mimicking distorted human voices and emitting loud, mechanical screeching sounds.",
+        "image": "images\\E-003.png"
+    }
+]
